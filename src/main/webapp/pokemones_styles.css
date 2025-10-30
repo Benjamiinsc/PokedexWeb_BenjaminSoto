@@ -1,0 +1,84 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 30 oct 2025, 2:20:11 a.m.
+    Author     : benja
+*/
+
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-image: url("https://slidechef.net/wp-content/uploads/2024/01/Pikachu-Pokemon-Background.jpg");
+    background-size: cover;
+    margin: 0;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+.container {
+    background-color: white; 
+    padding: 25px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 800px; 
+    margin: 20px auto;
+    box-sizing: border-box;
+}
+
+
+h1 {
+    text-align: center;
+    color: black;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+.pokemon-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 25px;
+}
+
+.pokemon-table th, .pokemon-table td {
+    padding: 12px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.pokemon-table thead {
+    background-color: #FFFFE0;
+    color: #333; 
+    font-weight: 600;
+}
+
+.pokemon-table img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+}
+
+
+.button-container {
+    text-align: center;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #FFFFE0; 
+    color: #333; 
+    padding: 12px 24px;
+    border: 2px solid #FFDB58; 
+    border-radius: 8px;
+    font-size: 1em;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #FFFACD; 
+}

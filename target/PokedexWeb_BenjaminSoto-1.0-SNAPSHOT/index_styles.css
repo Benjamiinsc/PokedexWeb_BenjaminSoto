@@ -1,0 +1,127 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 30 oct 2025, 2:17:30 a.m.
+    Author     : benja
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-image: url("https://slidechef.net/wp-content/uploads/2024/01/Pikachu-Pokemon-Background.jpg");
+    background-size: cover;
+    margin: 0;
+    padding: 15px; 
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; 
+    min-height: 100vh;
+    box-sizing: border-box; 
+}
+
+.form-container {
+    background-color: white;
+    padding: 25px; 
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 400px; 
+    box-sizing: border-box;
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+}
+
+h1 {
+    text-align: center;
+    color: #FFCB20;
+    margin-bottom: 25px;
+    font-size: 1.8em; 
+    width: 100%; 
+}
+
+form {
+    width: 100%; 
+}
+
+label {
+    display: block;
+    font-weight: 600; 
+    margin-bottom: 6px;
+    color: #FFCB20;
+}
+
+
+input[type="text"] {
+    width: 100%;
+    padding: 10px; 
+    border: 1px solid #cceeff;
+    border-radius: 8px;
+    box-sizing: border-box;
+    margin-bottom: 18px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+
+
+
+input[type="submit"] {
+    width: 100%;
+    padding: 14px; 
+    background-color: #FFCB20; 
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1em;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #FFCB40; 
+}
+
+
+.error-message {
+    color: #d93025; 
+    background-color: #fbe9e7;
+    border: 1px solid #d93025;
+    border-radius: 8px;
+    padding: 10px;
+    margin-top: 20px;
+    text-align: center;
+    font-weight: 500;
+    width: 100%; 
+    box-sizing: border-box;
+}
+
+
+@media (min-width: 600px) {
+    body {
+        align-items: center; 
+        padding: 20px;
+    }
+
+    .form-container {
+        padding: 40px;
+        max-width: 500px; 
+    }
+
+    h1 {
+        font-size: 2.2em; 
+    }
+
+    input[type="text"] {
+        padding: 12px;
+        margin-bottom: 20px;
+    }
+
+    input[type="submit"] {
+        padding: 15px;
+        font-size: 1.2em;
+    }
+}

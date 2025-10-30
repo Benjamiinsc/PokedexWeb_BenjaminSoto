@@ -1,0 +1,4 @@
+com\itson\pokedexweb_benjaminsoto\JakartaRestConfiguration.class
+Servlets\PokemonServlet.class
+com\itson\pokedexweb_benjaminsoto\resources\JakartaEE10Resource.class
+Dominio\Pokemon.class
